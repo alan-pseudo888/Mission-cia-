@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mission CIA - Accès Restreint</title>
+    <style>
+        body {
+            background-color: black;
+            color: lime;
+            font-family: monospace;
+            text-align: center;
+            margin-top: 100px;
+        }
+        button {
+            background-color: lime;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🔒 CENTRAL INTELLIGENCE AGENCY</h1>
+<p>Accès restreint - Niveau 7</p>
+
+<button onclick="reveal()">Entrer le code</button>
+
+<div id="secret" class="hidden">
+    <h2>Bienvenue Agent 🕵️‍♂️</h2>
+    <p>Mission active : Explorer Internet intelligemment.</p>
+    <p>Code d'accès validé : 1254</p>
+</div>
+
+<script>
+function reveal() {
+    document.getElementById("secret").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
